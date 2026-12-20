@@ -8,6 +8,12 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-006194.svg)](LICENSE)
 ![Platform: Windows](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-007BB9.svg)
 
+## See AERO work
+
+![AERO opening Chrome with the requested profile and searching YouTube](docs/demo.gif)
+
+<sub>AERO opening Chrome with the requested profile and searching YouTube for "Skydive Alternative". The click-through cursor, bubble and monitor glow overlay is hidden from Windows screen recordings by design; the compact launcher shows live progress.</sub>
+
 ## The problem AERO solves
 
 Most AI assistants can only tell you *how* to do something on your PC. AERO does it:
