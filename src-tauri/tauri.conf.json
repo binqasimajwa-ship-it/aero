@@ -1,0 +1,64 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "AERO",
+  "version": "2.4.1",
+  "identifier": "com.aero.desktop",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://127.0.0.1:1420",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "AERO",
+        "width": 1320,
+        "height": 920,
+        "minWidth": 960,
+        "minHeight": 680,
+        "center": true,
+        "resizable": true,
+        "fullscreen": false,
+        "backgroundColor": "#FFFFFF"
+      },
+      {
+        "label": "launcher",
+        "title": "AERO Launcher",
+        "width": 576,
+        "height": 176,
+        "minWidth": 576,
+        "minHeight": 148,
+        "resizable": false,
+        "decorations": false,
+        "transparent": true,
+        "shadow": false,
+        "alwaysOnTop": true,
+        "skipTaskbar": true,
+        "visible": false,
+        "center": true,
+        "focus": true
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self' data:; connect-src 'self' ipc: http://ipc.localhost"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "category": "Productivity",
+    "publisher": "AERO",
+    "copyright": "Copyright (c) 2026 AERO",
+    "shortDescription": "AERO - your intelligent Windows desktop companion.",
+    "longDescription": "AERO is an intelligent Windows desktop companion. Tell AERO what you need, and watch it get things done. This installer includes the guided onboarding for connecting an AI provider and enabling AERO's desktop capabilities.",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ]
+  }
+}

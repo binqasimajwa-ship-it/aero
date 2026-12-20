@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Default capability for AERO's main window.",
+  "windows": ["main", "launcher", "overlay"],
+  "permissions": ["core:default", "core:window:allow-start-dragging"]
+}

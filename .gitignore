@@ -1,0 +1,21 @@
+node_modules
+dist
+dist-ssr
+*.local
+src-tauri/target
+src-tauri/gen
+.DS_Store
+Thumbs.db
+
+# Local / internal files that are not part of the published project
+context.md
+vite.log
+*.log
+
+# Design reference exports (kept locally, not shipped)
+Onboarding 1/
+Onboarding 2/
+Onboarding 3/
+Onboarding 4/
+aero_dashboard/
+aero_floating_launcher/
