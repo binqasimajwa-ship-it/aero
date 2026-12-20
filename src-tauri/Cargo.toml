@@ -1,6 +1,6 @@
-[package]
+﻿[package]
 name = "aero"
-version = "2.4.1"
+version = "2.5.0"
 description = "AERO - your intelligent Windows desktop companion."
 authors = ["AERO contributors"]
 license = "MIT"

@@ -1,0 +1,33 @@
+name: Feature request
+description: Suggest a new capability or improvement for AERO.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      description: Describe the task or friction you are running into.
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: What would you like AERO to do?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives you have tried
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Launcher and voice
+        - Desktop automation
+        - AI providers and subscriptions
+        - Overlay and visuals
+        - Onboarding and dashboard
+        - Docs and developer experience
+        - Other
