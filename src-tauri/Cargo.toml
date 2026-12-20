@@ -1,4 +1,4 @@
-﻿[package]
+[package]
 name = "aero"
 version = "2.5.0"
 description = "AERO - your intelligent Windows desktop companion."
